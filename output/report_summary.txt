@@ -1,0 +1,6 @@
+Samples: 5000
+Train/Test split: 70/30
+Model: Dense(64)-Dense(64)-Dense(1), activations relu/linear
+Test MSE: 0.000004
+Test RMSE: 0.002104
+Files saved: data.csv, eg_model_tf/, loss_curve.png, 3d_true_vs_pred.png, grid_predictions.csv
